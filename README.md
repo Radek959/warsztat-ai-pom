@@ -85,3 +85,10 @@ npx playwright test --headed
 
 # Generowanie nowych snapshotów
 npx playwright test
+```
+
+### Potrzebujesz pomocy?
+
+Odezwij się do mnie na LinkedInie lub Insta: 
+- https://www.linkedin.com/in/rwasik/
+- https://www.instagram.com/radwasik/
