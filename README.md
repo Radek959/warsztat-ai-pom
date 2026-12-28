@@ -103,6 +103,4 @@ Odezwij się do mnie na LinkedInie lub Insta:
 
 Kod projektu jest dostępny na [licencji MIT](./LICENSE).
 
-Wyjątki:
-- Snapshoty w `playwright-test-project/tests/` pokazują stronę SauceDemo. Prawa do jej wyglądu i treści należą do Sauce Labs.
-- `playwright-test-project/playwright-report/index.html` to raport wygenerowany przez Playwright. Zawiera kod Playwrighta (Apache 2.0) i React (MIT).
+Wyjątek: snapshoty w `playwright-test-project/tests/` pokazują stronę SauceDemo. Prawa do jej wyglądu i treści należą do Sauce Labs.

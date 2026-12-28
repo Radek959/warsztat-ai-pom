@@ -47,4 +47,4 @@ The Playwright configuration can be found in `playwright.config.ts`. You can cus
 
 ## License
 
-This project is licensed under the [MIT License](../LICENSE). See the exceptions in the [main README](../README.md).
+This project is licensed under the [MIT License](../LICENSE). See the exception in the [main README](../README.md).
