@@ -85,25 +85,25 @@ Snapshots są zapisywane w folderze:
 
 ```
 tests/visual-login.spec.ts-snapshots/
-├── login-page-full-chromium-linux.png
-├── login-button-default-chromium-linux.png
-├── login-button-hover-chromium-linux.png
-├── login-form-empty-chromium-linux.png
-├── login-form-username-filled-chromium-linux.png
-├── login-form-both-filled-chromium-linux.png
-├── login-form-username-focused-chromium-linux.png
-├── login-form-password-focused-chromium-linux.png
-├── login-form-error-state-chromium-linux.png
-├── login-form-locked-user-error-chromium-linux.png
-├── login-container-full-chromium-linux.png
-├── login-page-desktop-1920x1080-chromium-linux.png
-├── login-page-tablet-768x1024-chromium-linux.png
-├── login-page-mobile-375x667-chromium-linux.png
-├── button-sequence-1-default-chromium-linux.png
-├── button-sequence-2-hover-chromium-linux.png
-├── button-sequence-3-active-chromium-linux.png
-├── button-sequence-4-after-click-chromium-linux.png
-└── login-button-css-validation-chromium-linux.png
+├── login-page-full-visual-tests-win32.png
+├── login-button-default-visual-tests-win32.png
+├── login-button-hover-visual-tests-win32.png
+├── login-form-empty-visual-tests-win32.png
+├── login-form-username-filled-visual-tests-win32.png
+├── login-form-both-filled-visual-tests-win32.png
+├── login-form-username-focused-visual-tests-win32.png
+├── login-form-password-focused-visual-tests-win32.png
+├── login-form-error-state-visual-tests-win32.png
+├── login-form-locked-user-error-visual-tests-win32.png
+├── login-container-full-visual-tests-win32.png
+├── login-page-desktop-1920x1080-visual-tests-win32.png
+├── login-page-tablet-768x1024-visual-tests-win32.png
+├── login-page-mobile-375x667-visual-tests-win32.png
+├── button-sequence-1-default-visual-tests-win32.png
+├── button-sequence-2-hover-visual-tests-win32.png
+├── button-sequence-3-active-visual-tests-win32.png
+├── button-sequence-4-after-click-visual-tests-win32.png
+└── login-button-css-validation-visual-tests-win32.png
 ```
 
 ## 🔍 Typy testów wizualnych
