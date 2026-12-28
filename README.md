@@ -11,63 +11,67 @@ Kompleksowy projekt testów automatycznych wykonany podczas Warsztatów AI, zawi
 ## 🏗️ Struktura projektu
 
 ```
-playwright-test-project/
-├── pages/                  # Page Object Model classes
-│   ├── BasePage.ts        # Klasa bazowa
-│   ├── LoginPage.ts       # Strona logowania
-│   ├── InventoryPage.ts   # Strona produktów
-│   └── CartPage.ts        # Strona koszyka
-├── components/            # Komponenty wielokrotnego użytku
-│   └── HeaderComponent.ts # Komponent nagłówka
-├── fixtures/              # Dane testowe
-│   └── testData.ts       # Centralne dane testowe
-├── tests/                 # Pliki testowe
-│   ├── login-pom.spec.ts         # Testy logowania (POM)
-│   ├── saucedemo-pom.spec.ts     # Główne testy E2E (POM)
-│   ├── visual-login.spec.ts      # Testy wizualne (kompleksowe)
-│   └── visual-simple.spec.ts     # Testy wizualne (podstawowe)
-└── docs/                  # Dokumentacja
-    ├── VISUAL-TESTS-SUMMARY.md   # Podsumowanie testów wizualnych
-    └── POM-README.md             # Dokumentacja Page Object Model
+warsztat-ai-pom/
+├── package.json               # Zależności (@playwright/test)
+├── package-lock.json
+└── playwright-test-project/   # Projekt z testami, tu uruchamiasz polecenia
+    ├── playwright.config.ts
+    ├── pages/                  # Page Object Model classes
+    │   ├── BasePage.ts        # Klasa bazowa
+    │   ├── LoginPage.ts       # Strona logowania
+    │   ├── InventoryPage.ts   # Strona produktów
+    │   └── CartPage.ts        # Strona koszyka
+    ├── components/            # Komponenty wielokrotnego użytku
+    │   └── HeaderComponent.ts # Komponent nagłówka
+    ├── fixtures/              # Dane testowe
+    │   └── testData.ts       # Centralne dane testowe
+    ├── tests/                 # Pliki testowe i snapshoty
+    │   ├── login-pom.spec.ts         # Testy logowania (POM)
+    │   ├── saucedemo-pom.spec.ts     # Główne testy E2E (POM)
+    │   ├── visual-login.spec.ts      # Testy wizualne (kompleksowe)
+    │   └── visual-simple.spec.ts     # Testy wizualne (podstawowe)
+    ├── POM-README.md             # Dokumentacja Page Object Model
+    ├── VISUAL-TESTING-README.md  # Przewodnik po testach wizualnych
+    └── VISUAL-TESTS-SUMMARY.md   # Podsumowanie testów wizualnych
 ```
 
-## 🎯 Testowane aplikacje
+## 🎯 Testowana aplikacja
 
-### 1. **SauceDemo** (https://saucedemo.com/)
+**SauceDemo** (https://saucedemo.com/), publiczna strona do ćwiczeń:
 - Logowanie użytkowników
-- Funkcjonalność e-commerce
+- Lista produktów i sortowanie
 - Zarządzanie koszykiem
-- Proces checkout
-
-### 2. **The Internet** (https://the-internet.herokuapp.com/)
-- Dynamiczne dodawanie/usuwanie elementów
-- Interakcje z DOM
-
-### 3. **Example.com** (https://example.com/)
-- Podstawowe testy nagłówków
 
 ## 🚀 Instalacja i uruchomienie
 
 ### Wymagania
 - Node.js (v18+)
-- npm lub yarn
+- npm
+- Połączenie z internetem (testy otwierają publiczną stronę SauceDemo)
 
 ### Instalacja
 ```bash
 # Klonowanie repozytorium
-git clone <repository-url>
-cd playwright-test-project
+git clone https://github.com/Radek959/warsztat-ai-pom.git
+cd warsztat-ai-pom
 
-# Instalacja zależności
-npm install
+# Instalacja zależności (w głównym folderze repozytorium)
+npm ci
 
-# Instalacja przeglądarek Playwright
-npx playwright install
+# Instalacja przeglądarki Playwright
+npx playwright install chromium
 ```
 
 ### Uruchamianie testów
 
+Polecenia uruchamiaj w folderze `playwright-test-project`, bo tam jest konfiguracja Playwrighta:
+
 ```bash
+cd playwright-test-project
+
+# Lista testów, bez uruchamiania
+npx playwright test --list
+
 # Wszystkie testy
 npm test
 
@@ -83,12 +87,20 @@ npx playwright test --ui
 # Testy z widoczną przeglądarką
 npx playwright test --headed
 
-# Generowanie nowych snapshotów
-npx playwright test
+# Aktualizacja snapshotów
+npx playwright test --project=visual-tests --update-snapshots
 ```
+
+Snapshoty w repozytorium powstały w Windows (końcówka `win32`). W systemie macOS lub Linux pierwsze uruchomienie testów wizualnych zapisze nowe snapshoty i zgłosi błąd braku wzorca. Dopiero kolejne uruchomienie porówna z nimi widok strony.
 
 ### Potrzebujesz pomocy?
 
 Odezwij się do mnie na LinkedInie lub Insta: 
 - https://www.linkedin.com/in/rwasik/
 - https://www.instagram.com/radwasik/
+
+## 📄 Licencja
+
+Kod projektu jest dostępny na [licencji MIT](./LICENSE).
+
+Wyjątek: snapshoty w `playwright-test-project/tests/` pokazują stronę SauceDemo. Prawa do jej wyglądu i treści należą do Sauce Labs.

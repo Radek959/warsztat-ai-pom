@@ -1,13 +1,19 @@
 # Playwright Test Project
 
-This project is set up to run automated tests using Playwright. It includes a basic test that verifies the header of the website [https://example.com/](https://example.com/).
+Automated tests for [SauceDemo](https://saucedemo.com/) written with Playwright: functional tests based on the Page Object Model and visual snapshot tests.
 
 ## Project Structure
 
 ```
 playwright-test-project
+├── components
+├── fixtures
+├── pages
 ├── tests
-│   └── example.spec.ts
+│   ├── login-pom.spec.ts
+│   ├── saucedemo-pom.spec.ts
+│   ├── visual-login.spec.ts
+│   └── visual-simple.spec.ts
 ├── playwright.config.ts
 ├── package.json
 └── README.md
@@ -15,23 +21,21 @@ playwright-test-project
 
 ## Getting Started
 
-To get started with this project, follow these steps:
+Dependencies are locked in the repository root, so install them there:
 
-1. **Clone the repository** (if applicable):
-   ```
-   git clone <repository-url>
-   cd playwright-test-project
-   ```
+```
+git clone https://github.com/Radek959/warsztat-ai-pom.git
+cd warsztat-ai-pom
+npm ci
+npx playwright install chromium
+```
 
-2. **Install dependencies**:
-   ```
-   npm install
-   ```
+Then run the tests from this directory:
 
-3. **Run the tests**:
-   ```
-   npx playwright test
-   ```
+```
+cd playwright-test-project
+npx playwright test
+```
 
 ## Writing Tests
 
@@ -43,4 +47,4 @@ The Playwright configuration can be found in `playwright.config.ts`. You can cus
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](../LICENSE). See the exception in the [main README](../README.md).

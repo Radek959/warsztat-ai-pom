@@ -14,8 +14,7 @@ playwright-test-project/
 │   ├── InventoryPage.ts            # Strona listy produktów
 │   └── CartPage.ts                 # Strona koszyka
 └── tests/
-    ├── saucedemo.spec.ts           # Stare testy (legacy approach)
-    ├── saucedemo-pom.spec.ts       # Nowe testy z POM
+    ├── saucedemo-pom.spec.ts       # Testy zakupów z POM
     └── login-pom.spec.ts           # Testy logowania z POM
 ```
 
@@ -99,9 +98,6 @@ npx playwright test tests/saucedemo-pom.spec.ts
 
 # Uruchom testy logowania
 npx playwright test tests/login-pom.spec.ts
-
-# Uruchom stare testy (porównanie)
-npx playwright test tests/saucedemo.spec.ts
 
 # Uruchom wszystkie testy
 npx playwright test
